@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <!-- Music note / sound wave icon matching header logo -->
+  <!-- Staff lines (music note path: d="M9 19V6l12-3v13") scaled up -->
+  <path d="M20 50V18l28-8v34" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Circle at bottom left of staff -->
+  <circle cx="14" cy="50" r="7" stroke="white" stroke-width="4.5" fill="none"/>
+  <!-- Circle at bottom right of staff -->
+  <circle cx="42" cy="42" r="7" stroke="white" stroke-width="4.5" fill="none"/>
+</svg>
