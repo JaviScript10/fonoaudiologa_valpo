@@ -17,7 +17,7 @@ function ContactDropdown() {
     setTimeout(() => {
       setSending(false);
       setSent(true);
-      window.open(`https://wa.me/56932376474?text=${encodeURIComponent(msg)}`, '_blank');
+      window.location.href = `https://wa.me/56932376474?text=${encodeURIComponent(msg)}`;
     }, 600);
   };
 
